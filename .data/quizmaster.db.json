@@ -208,6 +208,46 @@
       "icon": "Newspaper",
       "order_index": 1,
       "created_at": "2026-10-14T16:30:52.958Z"
+    },
+    {
+      "id": "sub-bank-awareness",
+      "category_id": "cat-banking",
+      "name": "Banking & Financial Awareness",
+      "slug": "banking-awareness",
+      "description": "RBI monetary policy, Basel norms, NPAs, digital payments & financial markets.",
+      "icon": "Landmark",
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.090Z"
+    },
+    {
+      "id": "sub-rrb-science",
+      "category_id": "cat-railways",
+      "name": "General Science & Railway GK",
+      "slug": "general-science-rrb",
+      "description": "Physics, Chemistry, Biology, Indian Railways network & current affairs.",
+      "icon": "Atom",
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.090Z"
+    },
+    {
+      "id": "sub-state-governance",
+      "category_id": "cat-state-psc",
+      "name": "State Governance & Regional History",
+      "slug": "state-governance",
+      "description": "Panchayati Raj, State Legislature, Governor powers & regional geography.",
+      "icon": "Compass",
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.090Z"
+    },
+    {
+      "id": "sub-defense-gat",
+      "category_id": "cat-defense",
+      "name": "General Ability & Defense Studies",
+      "slug": "defense-gat",
+      "description": "Indian Armed Forces, defense exercises, geography, physics & modern history.",
+      "icon": "Shield",
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.090Z"
     }
   ],
   "topics": [],
@@ -291,6 +331,86 @@
       "published_at": "2026-10-14T16:30:52.958Z",
       "created_at": "2026-10-14T16:30:52.958Z",
       "updated_at": "2026-10-14T16:30:52.958Z"
+    },
+    {
+      "id": "quiz-banking-ibps-po",
+      "title": "IBPS / SBI PO: Banking Awareness & Reasoning Mock",
+      "slug": "ibps-sbi-po-banking-reasoning-mock",
+      "description": "High-yield Banking & Financial Awareness and Logical Reasoning test aligned with IBPS PO and SBI PO Prelims/Mains.",
+      "category_id": "cat-banking",
+      "subject_id": "sub-bank-awareness",
+      "difficulty": "medium",
+      "duration_minutes": 10,
+      "total_marks": 8,
+      "passing_percentage": 50,
+      "negative_marking_per_wrong": 0.5,
+      "is_timed": true,
+      "shuffle_questions": false,
+      "shuffle_options": false,
+      "is_published": true,
+      "published_at": "2026-12-14T08:10:10.090Z",
+      "created_at": "2026-12-14T08:10:10.090Z",
+      "updated_at": "2026-12-14T08:10:10.090Z"
+    },
+    {
+      "id": "quiz-railways-rrb-ntpc",
+      "title": "RRB NTPC & Group D: General Science & Awareness Mock",
+      "slug": "rrb-ntpc-general-science-mock",
+      "description": "Exam-pattern CBT mock test covering Physics, Chemistry, Life Sciences, and Indian Railways facts.",
+      "category_id": "cat-railways",
+      "subject_id": "sub-rrb-science",
+      "difficulty": "medium",
+      "duration_minutes": 10,
+      "total_marks": 8,
+      "passing_percentage": 40,
+      "negative_marking_per_wrong": 0.33,
+      "is_timed": true,
+      "shuffle_questions": false,
+      "shuffle_options": false,
+      "is_published": true,
+      "published_at": "2026-12-14T08:10:10.090Z",
+      "created_at": "2026-12-14T08:10:10.090Z",
+      "updated_at": "2026-12-14T08:10:10.090Z"
+    },
+    {
+      "id": "quiz-state-psc-gs",
+      "title": "State PSC (MPSC / UPPSC / BPSC): State Governance Mock",
+      "slug": "state-psc-governance-mock",
+      "description": "Focused mock examination covering State Executive, Panchayati Raj Institutions, and Constitutional bodies.",
+      "category_id": "cat-state-psc",
+      "subject_id": "sub-state-governance",
+      "difficulty": "medium",
+      "duration_minutes": 10,
+      "total_marks": 8,
+      "passing_percentage": 45,
+      "negative_marking_per_wrong": 0.33,
+      "is_timed": true,
+      "shuffle_questions": false,
+      "shuffle_options": false,
+      "is_published": true,
+      "published_at": "2026-12-14T08:10:10.090Z",
+      "created_at": "2026-12-14T08:10:10.090Z",
+      "updated_at": "2026-12-14T08:10:10.090Z"
+    },
+    {
+      "id": "quiz-defense-nda-cds",
+      "title": "NDA & CDS: General Ability & Defense Mock Test",
+      "slug": "nda-cds-general-ability-mock",
+      "description": "Comprehensive NDA/CDS practice test covering defense commands, joint exercises, physical geography, and science.",
+      "category_id": "cat-defense",
+      "subject_id": "sub-defense-gat",
+      "difficulty": "medium",
+      "duration_minutes": 10,
+      "total_marks": 8,
+      "passing_percentage": 45,
+      "negative_marking_per_wrong": 0.33,
+      "is_timed": true,
+      "shuffle_questions": false,
+      "shuffle_options": false,
+      "is_published": true,
+      "published_at": "2026-12-14T08:10:10.090Z",
+      "created_at": "2026-12-14T08:10:10.090Z",
+      "updated_at": "2026-12-14T08:10:10.091Z"
     }
   ],
   "questions": [
@@ -1294,6 +1414,860 @@
       "id": "q-1791995453311-p69f",
       "created_at": "2026-10-14T16:30:53.311Z",
       "updated_at": "2026-10-14T16:30:53.311Z"
+    },
+    {
+      "id": "q-bank-1",
+      "quiz_id": "quiz-banking-ibps-po",
+      "category_id": "cat-banking",
+      "subject_id": "sub-bank-awareness",
+      "question_text": "Which regulatory norm requires commercial banks to maintain a minimum Capital to Risk-Weighted Assets Ratio (CRAR) to absorb potential losses?",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "explanation": "Basel III international regulatory framework sets Capital Adequacy Ratio (CAR / CRAR) standards. In India, RBI mandates scheduled commercial banks to maintain a minimum CRAR of 9% (plus a Capital Conservation Buffer of 2.5%).",
+      "difficulty": "medium",
+      "source_type": "previous_year",
+      "source_reference": "IBPS PO Mains Official Paper",
+      "pyq_year": 2023,
+      "pyq_exam": "IBPS PO",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-b1-1",
+          "question_id": "q-bank-1",
+          "option_text": "Basel III Capital Adequacy Norms",
+          "is_correct": true,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-b1-2",
+          "question_id": "q-bank-1",
+          "option_text": "Priority Sector Lending Guidelines",
+          "is_correct": false,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-b1-3",
+          "question_id": "q-bank-1",
+          "option_text": "Statutory Liquidity Ratio Mandate",
+          "is_correct": false,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-b1-4",
+          "question_id": "q-bank-1",
+          "option_text": "Prompt Corrective Action Threshold",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "q-bank-2",
+      "quiz_id": "quiz-banking-ibps-po",
+      "category_id": "cat-banking",
+      "subject_id": "sub-bank-awareness",
+      "question_text": "In the Indian banking system, an asset becomes a Non-Performing Asset (NPA) when interest or principal remains overdue for a period exceeding:",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "explanation": "According to RBI asset classification guidelines, a loan or advance is classified as a Non-Performing Asset (NPA) if interest and/or installment of principal remains overdue for a period of more than 90 days.",
+      "difficulty": "easy",
+      "source_type": "previous_year",
+      "source_reference": "SBI PO Prelims",
+      "pyq_year": 2022,
+      "pyq_exam": "SBI PO",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-b2-1",
+          "question_id": "q-bank-2",
+          "option_text": "30 days",
+          "is_correct": false,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-b2-2",
+          "question_id": "q-bank-2",
+          "option_text": "60 days",
+          "is_correct": false,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-b2-3",
+          "question_id": "q-bank-2",
+          "option_text": "90 days",
+          "is_correct": true,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-b2-4",
+          "question_id": "q-bank-2",
+          "option_text": "180 days",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "q-bank-3",
+      "quiz_id": "quiz-banking-ibps-po",
+      "category_id": "cat-banking",
+      "subject_id": "sub-bank-reasoning",
+      "question_text": "In a row of 40 students facing North, Rahul is 12th from the left end and Priya is 18th from the right end. How many students are sitting between Rahul and Priya?",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "explanation": "Total students = 40. Sum of positions from opposite ends = 12 + 18 = 30. Since 30 < 40 (no overlap), students between them = 40 - 30 = 10.",
+      "difficulty": "easy",
+      "source_type": "curated",
+      "source_reference": "IBPS PO Reasoning Practice",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-b3-1",
+          "question_id": "q-bank-3",
+          "option_text": "9",
+          "is_correct": false,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-b3-2",
+          "question_id": "q-bank-3",
+          "option_text": "10",
+          "is_correct": true,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-b3-3",
+          "question_id": "q-bank-3",
+          "option_text": "11",
+          "is_correct": false,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-b3-4",
+          "question_id": "q-bank-3",
+          "option_text": "12",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "q-bank-4",
+      "quiz_id": "quiz-banking-ibps-po",
+      "category_id": "cat-banking",
+      "subject_id": "sub-bank-awareness",
+      "question_text": "What is the full form of IFSC used for electronic fund transfers such as NEFT and RTGS in India?",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "explanation": "IFSC stands for Indian Financial System Code. It is an 11-character alphanumeric code assigned by RBI to uniquely identify every bank branch participating in NEFT, RTGS, and IMPS.",
+      "difficulty": "easy",
+      "source_type": "curated",
+      "source_reference": "RBI Payment Systems Guide",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-b4-1",
+          "question_id": "q-bank-4",
+          "option_text": "Indian Financial System Code",
+          "is_correct": true,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-b4-2",
+          "question_id": "q-bank-4",
+          "option_text": "International Fund Settlement Code",
+          "is_correct": false,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-b4-3",
+          "question_id": "q-bank-4",
+          "option_text": "Indian Fiscal Service Code",
+          "is_correct": false,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-b4-4",
+          "question_id": "q-bank-4",
+          "option_text": "Interbank Financial Standard Code",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "q-rrb-1",
+      "quiz_id": "quiz-railways-rrb-ntpc",
+      "category_id": "cat-railways",
+      "subject_id": "sub-rrb-science",
+      "question_text": "Which cell organelle is known as the \"powerhouse of the cell\" because it synthesizes ATP through cellular respiration?",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.33,
+      "explanation": "Mitochondria generate most of the chemical energy needed to power biochemical reactions in the cell, stored in small molecules called adenosine triphosphate (ATP).",
+      "difficulty": "easy",
+      "source_type": "previous_year",
+      "source_reference": "RRB NTPC CBT-1 Official Paper",
+      "pyq_year": 2021,
+      "pyq_exam": "RRB NTPC",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-r1-1",
+          "question_id": "q-rrb-1",
+          "option_text": "Ribosome",
+          "is_correct": false,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-r1-2",
+          "question_id": "q-rrb-1",
+          "option_text": "Mitochondria",
+          "is_correct": true,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-r1-3",
+          "question_id": "q-rrb-1",
+          "option_text": "Golgi Apparatus",
+          "is_correct": false,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-r1-4",
+          "question_id": "q-rrb-1",
+          "option_text": "Lysosome",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "q-rrb-2",
+      "quiz_id": "quiz-railways-rrb-ntpc",
+      "category_id": "cat-railways",
+      "subject_id": "sub-rrb-science",
+      "question_text": "What is the SI unit of electrical resistance?",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.33,
+      "explanation": "The SI unit of electrical resistance is the Ohm (Ω), named after German physicist Georg Simon Ohm. By Ohm law, R = V / I.",
+      "difficulty": "easy",
+      "source_type": "previous_year",
+      "source_reference": "RRB Group D Official Paper",
+      "pyq_year": 2022,
+      "pyq_exam": "RRB Group D",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-r2-1",
+          "question_id": "q-rrb-2",
+          "option_text": "Ampere",
+          "is_correct": false,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-r2-2",
+          "question_id": "q-rrb-2",
+          "option_text": "Volt",
+          "is_correct": false,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-r2-3",
+          "question_id": "q-rrb-2",
+          "option_text": "Ohm",
+          "is_correct": true,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-r2-4",
+          "question_id": "q-rrb-2",
+          "option_text": "Watt",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "q-rrb-3",
+      "quiz_id": "quiz-railways-rrb-ntpc",
+      "category_id": "cat-railways",
+      "subject_id": "sub-rrb-science",
+      "question_text": "Where is the headquarters of the Central Railway Zone of Indian Railways located?",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.33,
+      "explanation": "The Central Railway Zone of Indian Railways has its headquarters at Chhatrapati Shivaji Maharaj Terminus (CSMT) in Mumbai, Maharashtra.",
+      "difficulty": "medium",
+      "source_type": "curated",
+      "source_reference": "Indian Railways Zones Compendium",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-r3-1",
+          "question_id": "q-rrb-3",
+          "option_text": "Mumbai (CSMT)",
+          "is_correct": true,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-r3-2",
+          "question_id": "q-rrb-3",
+          "option_text": "Nagpur",
+          "is_correct": false,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-r3-3",
+          "question_id": "q-rrb-3",
+          "option_text": "Secunderabad",
+          "is_correct": false,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-r3-4",
+          "question_id": "q-rrb-3",
+          "option_text": "Jabalpur",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "q-rrb-4",
+      "quiz_id": "quiz-railways-rrb-ntpc",
+      "category_id": "cat-railways",
+      "subject_id": "sub-rrb-science",
+      "question_text": "Which gas is predominantly used in the artificial ripening of fruits like mangoes and bananas?",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.33,
+      "explanation": "Ethylene (C2H4) is a natural gaseous plant hormone widely used in regulated concentrations for the artificial ripening of fruits.",
+      "difficulty": "medium",
+      "source_type": "previous_year",
+      "source_reference": "RRB NTPC CBT-2",
+      "pyq_year": 2022,
+      "pyq_exam": "RRB NTPC",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-r4-1",
+          "question_id": "q-rrb-4",
+          "option_text": "Methane",
+          "is_correct": false,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-r4-2",
+          "question_id": "q-rrb-4",
+          "option_text": "Ethylene",
+          "is_correct": true,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-r4-3",
+          "question_id": "q-rrb-4",
+          "option_text": "Propane",
+          "is_correct": false,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-r4-4",
+          "question_id": "q-rrb-4",
+          "option_text": "Nitrogen Dioxide",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "q-psc-1",
+      "quiz_id": "quiz-state-psc-gs",
+      "category_id": "cat-state-psc",
+      "subject_id": "sub-state-governance",
+      "question_text": "Which Constitutional Amendment Act granted constitutional status and protection to Panchayati Raj Institutions (PRIs) in India?",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.33,
+      "explanation": "The 73rd Constitutional Amendment Act, 1992 added Part IX and the Eleventh Schedule to the Constitution, establishing a three-tier Panchayati Raj system across states.",
+      "difficulty": "easy",
+      "source_type": "previous_year",
+      "source_reference": "MPSC / UPPSC Prelims",
+      "pyq_year": 2021,
+      "pyq_exam": "State PSC",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-p1-1",
+          "question_id": "q-psc-1",
+          "option_text": "42nd Amendment Act",
+          "is_correct": false,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-p1-2",
+          "question_id": "q-psc-1",
+          "option_text": "73rd Amendment Act",
+          "is_correct": true,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-p1-3",
+          "question_id": "q-psc-1",
+          "option_text": "74th Amendment Act",
+          "is_correct": false,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-p1-4",
+          "question_id": "q-psc-1",
+          "option_text": "86th Amendment Act",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "q-psc-2",
+      "quiz_id": "quiz-state-psc-gs",
+      "category_id": "cat-state-psc",
+      "subject_id": "sub-state-governance",
+      "question_text": "Who appoints the Chairperson and members of a State Public Service Commission (SPSC), and who has the authority to remove them?",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.33,
+      "explanation": "Under Article 316 and Article 317 of the Constitution, although the Governor of the state appoints the Chairperson and members of an SPSC, they can be removed ONLY by the President of India.",
+      "difficulty": "hard",
+      "source_type": "previous_year",
+      "source_reference": "MPSC Rajyaseva Prelims",
+      "pyq_year": 2022,
+      "pyq_exam": "MPSC",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-p2-1",
+          "question_id": "q-psc-2",
+          "option_text": "Appointed by Governor, removed by Governor",
+          "is_correct": false,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-p2-2",
+          "question_id": "q-psc-2",
+          "option_text": "Appointed by Governor, removed only by the President",
+          "is_correct": true,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-p2-3",
+          "question_id": "q-psc-2",
+          "option_text": "Appointed by Chief Minister, removed by High Court",
+          "is_correct": false,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-p2-4",
+          "question_id": "q-psc-2",
+          "option_text": "Appointed by President, removed by State Assembly",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "q-psc-3",
+      "quiz_id": "quiz-state-psc-gs",
+      "category_id": "cat-state-psc",
+      "subject_id": "sub-state-governance",
+      "question_text": "Under which Article of the Indian Constitution can the Governor of a state promulgate an Ordinance when the State Legislature is not in session?",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.33,
+      "explanation": "Article 213 empowers the Governor of a state to promulgate ordinances during the recess of the State Legislature (analogous to Article 123 for the President).",
+      "difficulty": "medium",
+      "source_type": "curated",
+      "source_reference": "Constitution of India Art 213",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-p3-1",
+          "question_id": "q-psc-3",
+          "option_text": "Article 123",
+          "is_correct": false,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-p3-2",
+          "question_id": "q-psc-3",
+          "option_text": "Article 165",
+          "is_correct": false,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-p3-3",
+          "question_id": "q-psc-3",
+          "option_text": "Article 213",
+          "is_correct": true,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-p3-4",
+          "question_id": "q-psc-3",
+          "option_text": "Article 226",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "q-psc-4",
+      "quiz_id": "quiz-state-psc-gs",
+      "category_id": "cat-state-psc",
+      "subject_id": "sub-state-governance",
+      "question_text": "Which river is also known as \"Dakshin Ganga\" (Ganga of the South) in peninsular India?",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.33,
+      "explanation": "The Godavari River, originating from Trimbakeshwar in Nashik (Maharashtra), is the largest peninsular river system and is referred to as Dakshin Ganga.",
+      "difficulty": "easy",
+      "source_type": "previous_year",
+      "source_reference": "BPSC Prelims Official Paper",
+      "pyq_year": 2020,
+      "pyq_exam": "BPSC",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-p4-1",
+          "question_id": "q-psc-4",
+          "option_text": "Krishna",
+          "is_correct": false,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-p4-2",
+          "question_id": "q-psc-4",
+          "option_text": "Godavari",
+          "is_correct": true,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-p4-3",
+          "question_id": "q-psc-4",
+          "option_text": "Narmada",
+          "is_correct": false,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-p4-4",
+          "question_id": "q-psc-4",
+          "option_text": "Mahanadi",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "q-def-1",
+      "quiz_id": "quiz-defense-nda-cds",
+      "category_id": "cat-defense",
+      "subject_id": "sub-defense-gat",
+      "question_text": "\"Malabar\" is a multilateral naval exercise primarily conducted between the navies of India, the United States, Japan, and:",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.33,
+      "explanation": "Exercise Malabar brings together the Quad nations — India, the United States, Japan, and Australia — to strengthen maritime interoperability in the Indo-Pacific.",
+      "difficulty": "easy",
+      "source_type": "previous_year",
+      "source_reference": "CDS Official Paper",
+      "pyq_year": 2023,
+      "pyq_exam": "UPSC CDS",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-d1-1",
+          "question_id": "q-def-1",
+          "option_text": "France",
+          "is_correct": false,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-d1-2",
+          "question_id": "q-def-1",
+          "option_text": "Australia",
+          "is_correct": true,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-d1-3",
+          "question_id": "q-def-1",
+          "option_text": "United Kingdom",
+          "is_correct": false,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-d1-4",
+          "question_id": "q-def-1",
+          "option_text": "Singapore",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "q-def-2",
+      "quiz_id": "quiz-defense-nda-cds",
+      "category_id": "cat-defense",
+      "subject_id": "sub-defense-gat",
+      "question_text": "Where is the National Defence Academy (NDA), the joint defence service training institute of the Indian Armed Forces, located?",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.33,
+      "explanation": "The National Defence Academy (NDA) is located at Khadakwasla, Pune, Maharashtra, where cadets of the Army, Navy, and Air Force train together before joining their respective service academies.",
+      "difficulty": "easy",
+      "source_type": "curated",
+      "source_reference": "Indian Armed Forces Compendium",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-d2-1",
+          "question_id": "q-def-2",
+          "option_text": "Dehradun, Uttarakhand",
+          "is_correct": false,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-d2-2",
+          "question_id": "q-def-2",
+          "option_text": "Khadakwasla, Pune",
+          "is_correct": true,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-d2-3",
+          "question_id": "q-def-2",
+          "option_text": "Ezhimala, Kerala",
+          "is_correct": false,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-d2-4",
+          "question_id": "q-def-2",
+          "option_text": "Dundigal, Telangana",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "q-def-3",
+      "quiz_id": "quiz-defense-nda-cds",
+      "category_id": "cat-defense",
+      "subject_id": "sub-defense-gat",
+      "question_text": "Which phenomenon explains why the sky appears blue during clear daytime?",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.33,
+      "explanation": "Rayleigh scattering of sunlight by atmospheric gas molecules scatters shorter wavelengths (blue/violet) far more strongly than longer wavelengths (red), making the sky appear blue.",
+      "difficulty": "medium",
+      "source_type": "previous_year",
+      "source_reference": "NDA GAT Official Paper",
+      "pyq_year": 2021,
+      "pyq_exam": "UPSC NDA",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-d3-1",
+          "question_id": "q-def-3",
+          "option_text": "Total Internal Reflection",
+          "is_correct": false,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-d3-2",
+          "question_id": "q-def-3",
+          "option_text": "Rayleigh Scattering of Light",
+          "is_correct": true,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-d3-3",
+          "question_id": "q-def-3",
+          "option_text": "Doppler Shift",
+          "is_correct": false,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-d3-4",
+          "question_id": "q-def-3",
+          "option_text": "Photoelectric Effect",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
+    },
+    {
+      "id": "q-def-4",
+      "quiz_id": "quiz-defense-nda-cds",
+      "category_id": "cat-defense",
+      "subject_id": "sub-defense-gat",
+      "question_text": "The \"Nine Degree Channel\" separates which of the following island groups?",
+      "question_type": "single_choice",
+      "marks": 2,
+      "negative_marks": 0.33,
+      "explanation": "The Nine Degree Channel separates the island of Minicoy from the main Lakshadweep archipelago, whereas the Eight Degree Channel separates Minicoy from the Maldives.",
+      "difficulty": "hard",
+      "source_type": "previous_year",
+      "source_reference": "CDS Geography Official Paper",
+      "pyq_year": 2020,
+      "pyq_exam": "UPSC CDS",
+      "review_status": "approved",
+      "is_published": true,
+      "created_at": "2026-12-14T08:10:10.091Z",
+      "updated_at": "2026-12-14T08:10:10.091Z",
+      "options": [
+        {
+          "id": "opt-d4-1",
+          "question_id": "q-def-4",
+          "option_text": "Minicoy Island and main Lakshadweep archipelago",
+          "is_correct": true,
+          "order_index": 1,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-d4-2",
+          "question_id": "q-def-4",
+          "option_text": "Little Andaman and Car Nicobar",
+          "is_correct": false,
+          "order_index": 2,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-d4-3",
+          "question_id": "q-def-4",
+          "option_text": "North Andaman and Middle Andaman",
+          "is_correct": false,
+          "order_index": 3,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        },
+        {
+          "id": "opt-d4-4",
+          "question_id": "q-def-4",
+          "option_text": "India and Sri Lanka",
+          "is_correct": false,
+          "order_index": 4,
+          "created_at": "2026-12-14T08:10:10.091Z"
+        }
+      ]
     }
   ],
   "answer_options": [
@@ -2256,6 +3230,518 @@
       "is_correct": false,
       "order_index": 4,
       "created_at": "2026-10-14T16:30:53.311Z"
+    },
+    {
+      "id": "opt-b1-1",
+      "question_id": "q-bank-1",
+      "option_text": "Basel III Capital Adequacy Norms",
+      "is_correct": true,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-b1-2",
+      "question_id": "q-bank-1",
+      "option_text": "Priority Sector Lending Guidelines",
+      "is_correct": false,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-b1-3",
+      "question_id": "q-bank-1",
+      "option_text": "Statutory Liquidity Ratio Mandate",
+      "is_correct": false,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-b1-4",
+      "question_id": "q-bank-1",
+      "option_text": "Prompt Corrective Action Threshold",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-b2-1",
+      "question_id": "q-bank-2",
+      "option_text": "30 days",
+      "is_correct": false,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-b2-2",
+      "question_id": "q-bank-2",
+      "option_text": "60 days",
+      "is_correct": false,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-b2-3",
+      "question_id": "q-bank-2",
+      "option_text": "90 days",
+      "is_correct": true,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-b2-4",
+      "question_id": "q-bank-2",
+      "option_text": "180 days",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-b3-1",
+      "question_id": "q-bank-3",
+      "option_text": "9",
+      "is_correct": false,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-b3-2",
+      "question_id": "q-bank-3",
+      "option_text": "10",
+      "is_correct": true,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-b3-3",
+      "question_id": "q-bank-3",
+      "option_text": "11",
+      "is_correct": false,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-b3-4",
+      "question_id": "q-bank-3",
+      "option_text": "12",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-b4-1",
+      "question_id": "q-bank-4",
+      "option_text": "Indian Financial System Code",
+      "is_correct": true,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-b4-2",
+      "question_id": "q-bank-4",
+      "option_text": "International Fund Settlement Code",
+      "is_correct": false,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-b4-3",
+      "question_id": "q-bank-4",
+      "option_text": "Indian Fiscal Service Code",
+      "is_correct": false,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-b4-4",
+      "question_id": "q-bank-4",
+      "option_text": "Interbank Financial Standard Code",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r1-1",
+      "question_id": "q-rrb-1",
+      "option_text": "Ribosome",
+      "is_correct": false,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r1-2",
+      "question_id": "q-rrb-1",
+      "option_text": "Mitochondria",
+      "is_correct": true,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r1-3",
+      "question_id": "q-rrb-1",
+      "option_text": "Golgi Apparatus",
+      "is_correct": false,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r1-4",
+      "question_id": "q-rrb-1",
+      "option_text": "Lysosome",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r2-1",
+      "question_id": "q-rrb-2",
+      "option_text": "Ampere",
+      "is_correct": false,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r2-2",
+      "question_id": "q-rrb-2",
+      "option_text": "Volt",
+      "is_correct": false,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r2-3",
+      "question_id": "q-rrb-2",
+      "option_text": "Ohm",
+      "is_correct": true,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r2-4",
+      "question_id": "q-rrb-2",
+      "option_text": "Watt",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r3-1",
+      "question_id": "q-rrb-3",
+      "option_text": "Mumbai (CSMT)",
+      "is_correct": true,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r3-2",
+      "question_id": "q-rrb-3",
+      "option_text": "Nagpur",
+      "is_correct": false,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r3-3",
+      "question_id": "q-rrb-3",
+      "option_text": "Secunderabad",
+      "is_correct": false,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r3-4",
+      "question_id": "q-rrb-3",
+      "option_text": "Jabalpur",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r4-1",
+      "question_id": "q-rrb-4",
+      "option_text": "Methane",
+      "is_correct": false,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r4-2",
+      "question_id": "q-rrb-4",
+      "option_text": "Ethylene",
+      "is_correct": true,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r4-3",
+      "question_id": "q-rrb-4",
+      "option_text": "Propane",
+      "is_correct": false,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-r4-4",
+      "question_id": "q-rrb-4",
+      "option_text": "Nitrogen Dioxide",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p1-1",
+      "question_id": "q-psc-1",
+      "option_text": "42nd Amendment Act",
+      "is_correct": false,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p1-2",
+      "question_id": "q-psc-1",
+      "option_text": "73rd Amendment Act",
+      "is_correct": true,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p1-3",
+      "question_id": "q-psc-1",
+      "option_text": "74th Amendment Act",
+      "is_correct": false,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p1-4",
+      "question_id": "q-psc-1",
+      "option_text": "86th Amendment Act",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p2-1",
+      "question_id": "q-psc-2",
+      "option_text": "Appointed by Governor, removed by Governor",
+      "is_correct": false,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p2-2",
+      "question_id": "q-psc-2",
+      "option_text": "Appointed by Governor, removed only by the President",
+      "is_correct": true,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p2-3",
+      "question_id": "q-psc-2",
+      "option_text": "Appointed by Chief Minister, removed by High Court",
+      "is_correct": false,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p2-4",
+      "question_id": "q-psc-2",
+      "option_text": "Appointed by President, removed by State Assembly",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p3-1",
+      "question_id": "q-psc-3",
+      "option_text": "Article 123",
+      "is_correct": false,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p3-2",
+      "question_id": "q-psc-3",
+      "option_text": "Article 165",
+      "is_correct": false,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p3-3",
+      "question_id": "q-psc-3",
+      "option_text": "Article 213",
+      "is_correct": true,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p3-4",
+      "question_id": "q-psc-3",
+      "option_text": "Article 226",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p4-1",
+      "question_id": "q-psc-4",
+      "option_text": "Krishna",
+      "is_correct": false,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p4-2",
+      "question_id": "q-psc-4",
+      "option_text": "Godavari",
+      "is_correct": true,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p4-3",
+      "question_id": "q-psc-4",
+      "option_text": "Narmada",
+      "is_correct": false,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-p4-4",
+      "question_id": "q-psc-4",
+      "option_text": "Mahanadi",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d1-1",
+      "question_id": "q-def-1",
+      "option_text": "France",
+      "is_correct": false,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d1-2",
+      "question_id": "q-def-1",
+      "option_text": "Australia",
+      "is_correct": true,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d1-3",
+      "question_id": "q-def-1",
+      "option_text": "United Kingdom",
+      "is_correct": false,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d1-4",
+      "question_id": "q-def-1",
+      "option_text": "Singapore",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d2-1",
+      "question_id": "q-def-2",
+      "option_text": "Dehradun, Uttarakhand",
+      "is_correct": false,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d2-2",
+      "question_id": "q-def-2",
+      "option_text": "Khadakwasla, Pune",
+      "is_correct": true,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d2-3",
+      "question_id": "q-def-2",
+      "option_text": "Ezhimala, Kerala",
+      "is_correct": false,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d2-4",
+      "question_id": "q-def-2",
+      "option_text": "Dundigal, Telangana",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d3-1",
+      "question_id": "q-def-3",
+      "option_text": "Total Internal Reflection",
+      "is_correct": false,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d3-2",
+      "question_id": "q-def-3",
+      "option_text": "Rayleigh Scattering of Light",
+      "is_correct": true,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d3-3",
+      "question_id": "q-def-3",
+      "option_text": "Doppler Shift",
+      "is_correct": false,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d3-4",
+      "question_id": "q-def-3",
+      "option_text": "Photoelectric Effect",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d4-1",
+      "question_id": "q-def-4",
+      "option_text": "Minicoy Island and main Lakshadweep archipelago",
+      "is_correct": true,
+      "order_index": 1,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d4-2",
+      "question_id": "q-def-4",
+      "option_text": "Little Andaman and Car Nicobar",
+      "is_correct": false,
+      "order_index": 2,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d4-3",
+      "question_id": "q-def-4",
+      "option_text": "North Andaman and Middle Andaman",
+      "is_correct": false,
+      "order_index": 3,
+      "created_at": "2026-12-14T08:10:10.091Z"
+    },
+    {
+      "id": "opt-d4-4",
+      "question_id": "q-def-4",
+      "option_text": "India and Sri Lanka",
+      "is_correct": false,
+      "order_index": 4,
+      "created_at": "2026-12-14T08:10:10.091Z"
     }
   ],
   "quiz_attempts": [

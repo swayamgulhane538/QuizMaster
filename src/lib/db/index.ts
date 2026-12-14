@@ -47,7 +47,11 @@ interface DatabaseSchema {
   otp_verifications: OTPVerification[];
 }
 
-const DATA_DIR = path.join(process.cwd(), ".data");
+const BUNDLED_DATA_DIR = path.join(process.cwd(), ".data");
+const BUNDLED_DB_FILE = path.join(BUNDLED_DATA_DIR, "quizmaster.db.json");
+const DATA_DIR = process.env.VERCEL
+  ? path.join("/tmp", "quizmaster-data")
+  : BUNDLED_DATA_DIR;
 const DB_FILE = path.join(DATA_DIR, "quizmaster.db.json");
 
 class DatabaseStore {
@@ -63,10 +67,19 @@ class DatabaseStore {
     this.ensureDir();
     if (this.data) return this.data;
 
-    if (fs.existsSync(DB_FILE)) {
+    const sourceFile = fs.existsSync(DB_FILE)
+      ? DB_FILE
+      : fs.existsSync(BUNDLED_DB_FILE)
+        ? BUNDLED_DB_FILE
+        : null;
+
+    if (sourceFile) {
       try {
-        const raw = fs.readFileSync(DB_FILE, "utf-8");
+        const raw = fs.readFileSync(sourceFile, "utf-8");
         this.data = JSON.parse(raw);
+        if (sourceFile !== DB_FILE) {
+          this.save();
+        }
         return this.data!;
       } catch (err) {
         console.error("Failed to parse DB file, initializing fresh:", err);

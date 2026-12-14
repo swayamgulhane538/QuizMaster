@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, Clock, Award, BookOpen, CheckCircle2 } from "lucide-react";
 import { db } from "@/lib/db";
+import { CategoryPractice } from "@/components/quiz/category-practice";
 
 export const dynamic = "force-dynamic";
 
@@ -18,9 +19,14 @@ export default async function ExamCategoryDetailPage({
     notFound();
   }
 
-  const [subjects, quizzes] = await Promise.all([
+  const [subjects, quizzes, categoryQuestions] = await Promise.all([
     db.getSubjects(category.id),
     db.getQuizzes({ categoryId: category.id, publishedOnly: true }),
+    db.getQuestions({
+      categoryId: category.id,
+      reviewStatus: "approved",
+      isPublished: true,
+    }),
   ]);
 
   return (
@@ -110,7 +116,7 @@ export default async function ExamCategoryDetailPage({
 
                   <div className="mt-4 flex items-center gap-4 text-xs font-semibold text-slate-600 dark:text-slate-300">
                     <span>⏱️ {quiz.duration_minutes} Mins</span>
-                    <span>📝 {quiz.questions_count || 5} Questions</span>
+                    <span>📝 {quiz.questions_count ?? 0} Questions</span>
                     <span>🎯 {quiz.total_marks} Marks</span>
                     <span>⚠️ -{quiz.negative_marking_per_wrong} Negative</span>
                   </div>
@@ -128,6 +134,11 @@ export default async function ExamCategoryDetailPage({
             ))}
           </div>
         )}
+      </div>
+
+      {/* Category Practice Questions */}
+      <div className="pt-4">
+        <CategoryPractice questions={categoryQuestions} />
       </div>
 
     </div>

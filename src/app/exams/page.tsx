@@ -57,12 +57,15 @@ export default async function ExamsPage() {
                 {cat.description}
               </p>
 
-              <div className="mt-6 flex items-center gap-3 text-xs font-semibold text-slate-500 dark:text-slate-400">
+              <div className="mt-6 flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
                 <span className="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800">
-                  {cat.subjects_count || 1} Subjects
+                  {cat.subjects_count ?? 0} Subjects
                 </span>
                 <span className="px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400">
-                  {cat.quizzes_count || 1} Tests Available
+                  {cat.quizzes_count ?? 0} Tests
+                </span>
+                <span className="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400">
+                  {cat.questions_count ?? 0} Questions
                 </span>
               </div>
             </div>
@@ -72,7 +75,7 @@ export default async function ExamsPage() {
                 href={`/exams/${cat.slug}`}
                 className="w-full py-3 px-4 rounded-xl text-center text-xs font-bold text-white bg-indigo-600 hover:bg-indigo-700 shadow-md shadow-indigo-600/20 transition-all flex items-center justify-center"
               >
-                View Syllabus & Tests <ArrowRight className="w-3.5 h-3.5 ml-1.5" />
+                Explore Questions & Tests <ArrowRight className="w-3.5 h-3.5 ml-1.5" />
               </Link>
             </div>
           </div>
@@ -111,7 +114,7 @@ export default async function ExamsPage() {
 
               <div className="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs">
                 <span className="text-slate-400 font-semibold">
-                  ⏱️ {quiz.duration_minutes}m • {quiz.questions_count || 5} Qs
+                  ⏱️ {quiz.duration_minutes}m • {quiz.questions_count ?? 0} Qs
                 </span>
                 <Link
                   href={`/quiz/${quiz.id}`}

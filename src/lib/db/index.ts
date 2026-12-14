@@ -77,7 +77,8 @@ class DatabaseStore {
       try {
         const raw = fs.readFileSync(sourceFile, "utf-8");
         this.data = JSON.parse(raw);
-        if (sourceFile !== DB_FILE) {
+        const changed = this.syncMissingSeedRecords(this.data!);
+        if (sourceFile !== DB_FILE || changed) {
           this.save();
         }
         return this.data!;
@@ -145,6 +146,53 @@ class DatabaseStore {
     this.data = initialSchema;
     this.save();
     return this.data;
+  }
+
+  private syncMissingSeedRecords(schema: DatabaseSchema): boolean {
+    let changed = false;
+
+    const existingCatIds = new Set(schema.exam_categories.map((c) => c.id));
+    for (const cat of INITIAL_CATEGORIES) {
+      if (!existingCatIds.has(cat.id)) {
+        schema.exam_categories.push(cat);
+        changed = true;
+      }
+    }
+
+    const existingSubIds = new Set(schema.exam_subjects.map((s) => s.id));
+    for (const sub of INITIAL_SUBJECTS) {
+      if (!existingSubIds.has(sub.id)) {
+        schema.exam_subjects.push(sub);
+        changed = true;
+      }
+    }
+
+    const existingQuizIds = new Set(schema.quizzes.map((q) => q.id));
+    for (const quiz of INITIAL_QUIZZES) {
+      if (!existingQuizIds.has(quiz.id)) {
+        schema.quizzes.push(quiz);
+        changed = true;
+      }
+    }
+
+    const existingQuestionIds = new Set(schema.questions.map((q) => q.id));
+    const existingOptionIds = new Set(schema.answer_options.map((o) => o.id));
+    for (const q of INITIAL_QUESTIONS) {
+      if (!existingQuestionIds.has(q.id)) {
+        schema.questions.push(q);
+        changed = true;
+      }
+      if (q.options) {
+        for (const opt of q.options) {
+          if (!existingOptionIds.has(opt.id)) {
+            schema.answer_options.push(opt);
+            changed = true;
+          }
+        }
+      }
+    }
+
+    return changed;
   }
 
   private save() {
@@ -229,6 +277,9 @@ class DatabaseStore {
         ...cat,
         subjects_count: db.exam_subjects.filter((s) => s.category_id === cat.id).length,
         quizzes_count: db.quizzes.filter((q) => q.category_id === cat.id && q.is_published).length,
+        questions_count: db.questions.filter(
+          (q) => q.category_id === cat.id && q.review_status === "approved" && q.is_published
+        ).length,
       }));
   }
 
@@ -240,6 +291,9 @@ class DatabaseStore {
       ...cat,
       subjects_count: db.exam_subjects.filter((s) => s.category_id === cat.id).length,
       quizzes_count: db.quizzes.filter((q) => q.category_id === cat.id && q.is_published).length,
+      questions_count: db.questions.filter(
+        (q) => q.category_id === cat.id && q.review_status === "approved" && q.is_published
+      ).length,
     };
   }
 
@@ -285,7 +339,9 @@ class DatabaseStore {
       ...quiz,
       category: db.exam_categories.find((c) => c.id === quiz.category_id),
       subject: db.exam_subjects.find((s) => s.id === quiz.subject_id),
-      questions_count: db.questions.filter((q) => q.quiz_id === quiz.id && q.review_status === "approved").length,
+      questions_count: db.questions.filter(
+        (q) => q.quiz_id === quiz.id && q.review_status === "approved" && q.is_published
+      ).length,
     }));
   }
 
@@ -297,7 +353,9 @@ class DatabaseStore {
       ...quiz,
       category: db.exam_categories.find((c) => c.id === quiz.category_id),
       subject: db.exam_subjects.find((s) => s.id === quiz.subject_id),
-      questions_count: db.questions.filter((q) => q.quiz_id === quiz.id && q.review_status === "approved").length,
+      questions_count: db.questions.filter(
+        (q) => q.quiz_id === quiz.id && q.review_status === "approved" && q.is_published
+      ).length,
     };
   }
 

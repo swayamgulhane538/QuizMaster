@@ -196,7 +196,9 @@ export default async function HomePage() {
                 {cat.description}
               </p>
               <div className="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-semibold text-slate-500 dark:text-slate-400">
-                <span>{cat.quizzes_count || 1} Mock Tests</span>
+                <span>
+                  {cat.quizzes_count ?? 0} Mock Tests • {cat.questions_count ?? 0} Qs
+                </span>
                 <span className="text-indigo-600 dark:text-indigo-400 group-hover:translate-x-1 transition-transform">
                   Practice →
                 </span>
@@ -267,7 +269,7 @@ export default async function HomePage() {
                   </div>
                   <div>
                     <span className="block font-bold text-slate-900 dark:text-white">
-                      {quiz.questions_count || 5} Qs
+                      {quiz.questions_count ?? 0} Qs
                     </span>
                     <span className="text-[10px] text-slate-400 uppercase font-semibold">Questions</span>
                   </div>

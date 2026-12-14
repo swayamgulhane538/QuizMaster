@@ -39,6 +39,7 @@ export interface ExamCategory {
   created_at: string;
   subjects_count?: number;
   quizzes_count?: number;
+  questions_count?: number;
 }
 
 export interface ExamSubject {

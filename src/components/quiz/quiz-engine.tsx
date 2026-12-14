@@ -65,6 +65,7 @@ export function QuizEngine({ quiz, questions, initialAttempt }: QuizEngineProps)
 
   // Timer countdown
   useEffect(() => {
+    if (questions.length === 0) return;
     if (timeLeftSeconds <= 0) {
       handleFinalSubmit(true); // auto submit on expiry
       return;
@@ -112,6 +113,28 @@ export function QuizEngine({ quiz, questions, initialAttempt }: QuizEngineProps)
     selected_option_id: undefined,
     is_marked_for_review: false,
   };
+
+  if (questions.length === 0 || !currentQuestion) {
+    return (
+      <div className="max-w-2xl mx-auto px-4 py-20 text-center space-y-4">
+        <div className="p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+          <AlertCircle className="w-10 h-10 text-amber-500 mx-auto" />
+          <h2 className="text-xl font-bold text-slate-900 dark:text-white">
+            No Published Questions in This Quiz Yet
+          </h2>
+          <p className="text-sm text-slate-500 dark:text-slate-400">
+            This mock test currently has no approved questions. Please explore other categories or check back after the next question update.
+          </p>
+          <button
+            onClick={() => router.push("/exams")}
+            className="px-6 py-2.5 rounded-xl text-xs font-bold text-white bg-indigo-600 hover:bg-indigo-700 transition-all"
+          >
+            Back to Exam Categories
+          </button>
+        </div>
+      </div>
+    );
+  }
 
   const handleSelectOption = (optId: string) => {
     const updated: Record<string, AnswerState> = {
